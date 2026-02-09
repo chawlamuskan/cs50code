@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+        <link href="styles.css" rel="stylesheet">
+
+        <title>My Webpage</title>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function(){
+
+                let me = document.querySelectorAll('.me');
+                for (let i = 0; i < me.length; i++) {
+                    me[i].addEventListener('click', function() {
+                        me[i].style.backgroundColor = 'pink';
+                    });
+                }
+
+                });
+
+
+        </script>
+
+    </head>
+    <body>
+        <h1><i>Hey, It's Me</i></h1>
+        <p style="text-align:center">
+        <img src="https://www.shutterstock.com/image-vector/emoticon-making-tada-gesture-open-260nw-1117798181.jpg"
+         alt="Me Emoji" title="Welcome" width="40%" height="auto"><p>
+            <br>
+            <br>
+        </p>
+        <h2>Find out more about me</h2>
+        <br>
+        <table>
+                <tr>
+                    <td>
+                        <a href ="hobby.html"><img src="https://mondly-website.s3.eu-west-1.amazonaws.com/website/assets/phrasebook/17143"
+                        alt="Hobbys" title="Hobbys" width="50%" height="auto"></a>
+                    </td>
+                    <td>
+                        <a href ="travel.html"><img src="https://media.istockphoto.com/id/1044888538/de/foto/foto-collage-gemacht-der-vielf%C3%A4ltigen-welt-reiseziele.jpg?s=612x612&w=0&k=20&c=Gc4GG23grdnwefSyMxLZeXBvpbc4t8MCk3JqF8k_-rU="
+                        alt="Travel" title="Travel" width="70%" height="auto"></a>
+                    </td>
+                    <td>
+                        <a href="india.html"><img src="https://t3.ftcdn.net/jpg/01/17/79/44/360_F_117794487_ttXDoXhw8pNK9F6XVvcTAgQUg4ncObJ8.jpg"
+                        alt="India" title="Home" width="90%" height="auto"></a>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <button class="me">Hobbys</button>
+                    </td>
+                    <td>
+                        <button class="me">Travel</button>
+                    </td>
+                    <td>
+                        <button class="me">India</button>
+                    </td>
+                </tr>
+        </table>
+
+        <br>
+        <h2>Click on the pictures & buttons</h2>
+
+        <br>
+        <br>
+
+        <div class="alert alert-danger" role="alert">
+            Thanks for checking out my page :)
+        </div>
+
+        <br>
+        <br>
+    </body>
+</html>

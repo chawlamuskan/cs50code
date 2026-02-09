@@ -1,0 +1,25 @@
+my HTML tags:
+
+<i></i>
+<h1></h1>
+<img src=""/>
+<table></table>
+<br>
+<ul></ul>
+<p></p>
+<a href=""></a>
+<ol></ol>
+<details></details>
+
+
+my css properties:
+
+text-align: center;
+font-family: Comic Sans MS;
+font-size: 110pt;
+border-style: dotted;
+background-color: darkgrey;
+
+I chose JavaScript to change the color of the buttons on the homepage and make them pink by clicking on them.
+
+I chose Bootstrap to create an alert message to the user and thank him for checking out my page.
