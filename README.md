@@ -1,24 +1,45 @@
-# CS50 – Introduction to Computer Science
+# CS50x: Introduction to Computer Science (Harvard University)
 
-This repository contains selected programming exercises and projects completed as part of **CS50: Introduction to Computer Science (Harvard University)**.
+This repository contains all problem sets completed during the **CS50x: Introduction to Computer Science** course offered by **Harvard University**.  
+It demonstrates my foundational knowledge in programming, algorithms, and computational thinking.
+
+---
 
 ## About the Course
-CS50 is an introductory computer science course covering:
-- Algorithms and data structures
-- Programming in C and Python
-- Memory management
-- Problem-solving and computational thinking
 
-## About This Repository
-The purpose of this repository is to showcase my learning progress and programming skills.
-Only selected problem sets and projects are included for clarity and readability.
+CS50x is an entry-level computer science course that teaches students how to think algorithmically and solve problems efficiently.  
+Topics covered include:
 
-## Technologies Used
-- C
-- Python
+- Programming in C and Python  
+- Algorithms & Data Structures
+- Memory management and pointers  
+- SQL and database basics  
+- Web development fundamentals (HTML, CSS, Flask)  
+- Problem-solving, debugging, and software design  
 
-## Status
-Additional exercises and projects will be added progressively.
+---
+
+## Languages & Tools
+
+- **Programming Languages:** C, Python, SQL, HTML, CSS, Bootstrap  
+- **Frameworks & Tools:** Flask, Git, GitHub  
+
+---
+
+## About this Repository
+
+This repository contains all the problem sets I completed for CS50x.  
+Each folder corresponds to a specific problem set and contains my solutions, code files, and supporting documentation where applicable.  
+
+It showcases my **progression in programming**, from basic coding exercises to more advanced algorithmic problems.  
+
+---
+
+## Certificate
+
+I successfully completed **CS50x: Introduction to Computer Science** and received the official certificate.  
+[View Certificate](https://courses.edx.org/certificates/ecb2a07a17a54c5ebe9efe4fab96d58e)
+
 
 ## Author
 Muskan Chawla  
